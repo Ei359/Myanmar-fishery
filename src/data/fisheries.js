@@ -1,0 +1,77 @@
+export const fisheries = [
+  {
+    slug: 'freshwater-fishes',
+    title: 'Freshwater fisheries',
+    shortTitle: 'Freshwater fishes',
+    description: 'The archived portal includes a dedicated Freshwater Fishes section. Current sector information was not available in the captured source.',
+    image: 'photo-1500375592092-40eb2168fd21',
+    icon: 'waves',
+  },
+  {
+    slug: 'marine-fisheries',
+    title: 'Marine fisheries',
+    shortTitle: 'Marine fishes',
+    description: 'The archived portal includes a dedicated Marine Fishes section. Current sector information was not available in the captured source.',
+    image: 'photo-1518837695005-2083093ee35b',
+    icon: 'ship',
+  },
+  {
+    slug: 'aquatic-fauna',
+    title: 'Aquatic fauna',
+    shortTitle: 'Aquatic fauna',
+    description: 'Aquatic Fauna was a separate section in the archived portal. This page does not infer a current program or institutional role.',
+    image: 'photo-1530053969600-caed2596d242',
+    icon: 'fish',
+  },
+  {
+    slug: 'aquaculture',
+    title: 'Aquaculture',
+    shortTitle: 'Aquaculture',
+    description: 'The archive refers to fish, shrimp and prawn culture and lists Aquatic Fauna as a portal section. It does not provide current aquaculture programs or data.',
+    image: 'photo-1530053969600-caed2596d242',
+    icon: 'waves',
+  },
+  {
+    slug: 'livestock',
+    title: 'Fishery & livestock',
+    shortTitle: 'Fishery & livestock',
+    description: 'The historic portal described itself as an information and trade exchange portal for Myanmar fishery and livestock businesses.',
+    image: 'photo-1516937941344-00b4e0337589',
+    icon: 'anchor',
+  },
+  {
+    slug: 'seafood-processing',
+    title: 'Fishery processing',
+    shortTitle: 'Processing',
+    description: 'The archived portal linked to the Myanmar Fishery Products Processors & Exporters Association and described value-added products among its objectives.',
+    image: 'photo-1559737558-2f5a35f4523b',
+    icon: 'package',
+  },
+  {
+    slug: 'fishery-exports',
+    title: 'Fishery exports',
+    shortTitle: 'Exports',
+    description: 'Market access and international awareness for Myanmar fishery products appeared among the portal’s stated objectives. Current export information is unavailable.',
+    image: 'photo-1516937941344-00b4e0337589',
+    icon: 'package',
+  },
+  {
+    slug: 'fishery-products',
+    title: 'Fishery products & trade',
+    shortTitle: 'Products & trade',
+    description: 'Trade, market access, and value-added products were among the aims stated by the original portal.',
+    image: 'photo-1559737558-2f5a35f4523b',
+    icon: 'package',
+  },
+  {
+    slug: 'sustainable-development',
+    title: 'Sustainable development',
+    shortTitle: 'Development',
+    description: 'The archive does not define a sustainability program or use this as a named section. This topic is included as a requested navigation category, without implying a current initiative.',
+    image: 'photo-1469474968028-56623f02e42e',
+    icon: 'sprout',
+  },
+]
+
+export const imageUrl = (id, width = 900) =>
+  `https://images.unsplash.com/${id}?auto=format&fit=crop&w=${width}&q=82`
