@@ -1,0 +1,95 @@
+.legacy-shell:has(.legacy-fair-photo-gallery) .legacy-columns main {
+  padding: 0;
+}
+
+.legacy-fair-photo-gallery {
+  width: 100%;
+  min-width: 0;
+  padding: 50px 10px 24px;
+  color: #000;
+  font-family: "Times New Roman", Times, serif;
+}
+
+.legacy-shell .legacy-fair-photo-heading {
+  margin: 0 0 17px;
+  padding: 0;
+  background: transparent;
+  color: #000;
+  font: normal 16px/20px "Times New Roman", Times, serif;
+  text-align: center;
+}
+
+.legacy-fair-photo-table {
+  width: auto;
+  margin: 0 auto;
+  border: 1px solid #777;
+  border-collapse: collapse;
+  background: #fff;
+}
+
+.legacy-fair-photo-table td {
+  width: 115px;
+  height: 105px;
+  padding: 4px;
+  border: 1px solid #777;
+  text-align: center;
+  vertical-align: top;
+}
+
+.legacy-fair-photo-link {
+  display: flex;
+  width: 101px;
+  align-items: center;
+  flex-direction: column;
+  margin: 0 auto;
+  color: #00e;
+  font: bold 14px/16px "Times New Roman", Times, serif;
+  text-decoration: underline;
+}
+
+.legacy-fair-photo-link img {
+  display: block;
+  width: 101px;
+  height: 76px;
+  margin: 0 0 1px;
+  border: 1px solid #06e;
+  background: #fff;
+  color: #00e;
+  object-fit: cover;
+  font: bold 14px "Times New Roman", Times, serif;
+}
+
+.legacy-fair-photo-placeholder {
+  display: grid;
+  width: 101px;
+  height: 76px;
+  place-items: center;
+  margin: 0 0 1px;
+  border: 1px solid #06e;
+  background: #fff;
+  color: #555;
+  font: 12px/14px Arial, Helvetica, sans-serif;
+}
+
+.legacy-fair-photo-link span {
+  display: block;
+  line-height: 16px;
+}
+
+.legacy-fair-photo-unavailable .legacy-fair-photo-link,
+.legacy-fair-photo-unavailable .legacy-fair-photo-link img,
+.legacy-fair-photo-unavailable .legacy-fair-photo-placeholder {
+  border-color: #f60;
+  color: #f60;
+}
+
+@media (max-width: 700px) {
+  .legacy-fair-photo-gallery {
+    overflow-x: auto;
+    padding-top: 30px;
+  }
+
+  .legacy-fair-photo-table {
+    margin-left: 0;
+  }
+}

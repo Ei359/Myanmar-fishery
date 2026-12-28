@@ -1,49 +1,91 @@
 import { useState } from 'react'
-import { Mail, MapPin, Phone, Send } from 'lucide-react'
-import { useTranslation } from 'react-i18next'
-import PageIntro from '../components/PageIntro'
+import './Contact.css'
+import { saveLocalSubmission } from '../utils/localSubmissions'
 
 export default function Contact() {
-  const { t } = useTranslation()
-  const [submitted, setSubmitted] = useState(false)
+  const [submissionMessage, setSubmissionMessage] = useState('')
+
   function handleSubmit(event) {
     event.preventDefault()
-    if (!event.currentTarget.reportValidity()) return
-    setSubmitted(true)
-    event.currentTarget.reset()
+    const form = event.currentTarget
+    try {
+      saveLocalSubmission('contact', form)
+      form.reset()
+      setSubmissionMessage('Saved in this browser. Your request was not sent.')
+    } catch {
+      setSubmissionMessage('Could not save this request in local storage.')
+    }
   }
+
+  function handleReset() {
+    setSubmissionMessage('')
+  }
+
   return (
-    <>
-      <PageIntro title="Contact" summary="The following details are transcribed from the historic portal’s contact panel and should not be assumed to be current." />
-      <section className="section"><div className="container contact-layout">
-        <div>
-          <div className="historical-alert"><strong>{t('Historical listing · verify before use')}</strong><p>{t('contactNote')}</p></div>
-          <div className="contact-office">
-            <span className="eyebrow">{t('ARCHIVED CONTACT 01')}</span><h2>{t('Directorate of Trade')}</h2>
-            <p><MapPin size={17} /> {t('No. 228/240, Strand Road, Yangon')}</p>
-            <p><Phone size={17} /> {t('Tel: 283514 / 283517 / 256162 · Fax: 95-1-284823')}</p>
-            <p><Mail size={17} /> <a href="mailto:com@mptmail.net.mm">com@mptmail.net.mm</a></p>
+    <section className="legacy-contact-page" aria-labelledby="contact-page-title">
+      <h1 id="contact-page-title" className="legacy-contact-page-title">Contact Us</h1>
+
+      <div className="legacy-contact-page-heading">
+        <h2>
+          Myanmar Fishery and Livestock Fair - 2003<br />
+          Organizing Committee
+        </h2>
+      </div>
+
+      <div className="legacy-contact-page-offices">
+        <section>
+          <strong>Directorate of Trade</strong>
+          <p>No:228/240, Strand Road, Yangon, Myanmar.</p>
+          <p>Fax : 95-1-284823&nbsp;&nbsp; Tel : 283514 / 283517 / 256162</p>
+          <p>E-mail : <a href="mailto:com@mptmail.net.mm">com@mptmail.net.mm</a></p>
+        </section>
+
+        <section>
+          <strong>Department of Fisheries</strong>
+          <p>Sin Min Road, Ahlone, Yangon, Myanmar.</p>
+          <p>Fax : 95-1-228258&nbsp;&nbsp; Tel : 095-1-211382 / 211376</p>
+          <p>E-mail : <a href="mailto:dof@mptmail.net.mm">dof@mptmail.net.mm</a></p>
+        </section>
+      </div>
+
+      <div className="legacy-contact-page-form">
+        <h2>Your Special Request</h2>
+        <form
+          onSubmit={handleSubmit}
+          onReset={handleReset}
+          onInvalid={() => setSubmissionMessage('Please complete the required fields and correct any highlighted values.')}
+          onChange={() => setSubmissionMessage('')}
+        >
+          <label htmlFor="contact-name">Your Name</label><span>:</span>
+          <input id="contact-name" name="name" type="text" autoComplete="name" minLength={2} required />
+
+          <label htmlFor="contact-organization">Organization</label><span>:</span>
+          <input id="contact-organization" name="organization" type="text" autoComplete="organization" />
+
+          <label htmlFor="contact-address">Address</label><span>:</span>
+          <input id="contact-address" name="address" type="text" autoComplete="street-address" />
+
+          <label htmlFor="contact-telephone">Tel</label><span>:</span>
+          <input id="contact-telephone" name="telephone" type="tel" autoComplete="tel" pattern="[0-9+() /-]{6,32}" title="Enter a valid telephone number." />
+
+          <label htmlFor="contact-fax">Fax</label><span>:</span>
+          <input id="contact-fax" name="fax" type="text" pattern="[0-9+() /-]{6,32}" title="Enter a valid fax number." />
+
+          <label htmlFor="contact-email">Email</label><span>:</span>
+          <input id="contact-email" name="email" type="email" autoComplete="email" required />
+
+          <label htmlFor="contact-request">Request</label><span>:</span>
+          <textarea id="contact-request" name="request" rows="5" minLength={5} required />
+
+          <span aria-hidden="true"></span><span aria-hidden="true"></span>
+          <div className="legacy-contact-page-actions">
+            <button type="submit">Send</button>
+            <button type="reset">Cancel</button>
           </div>
-          <div className="contact-office">
-            <span className="eyebrow">{t('ARCHIVED CONTACT 02')}</span><h2>{t('Department of Fisheries')}</h2>
-            <p><MapPin size={17} /> {t('Sin Min Road, Ahlone, Yangon')}</p>
-            <p><Phone size={17} /> {t('Tel: 095-1-211382 / 211376 · Fax: 95-1-228258')}</p>
-            <p><Mail size={17} /> <a href="mailto:dof@mptmail.net.mm">dof@mptmail.net.mm</a></p>
-          </div>
-          <span className="source-caption">{t('Source: archived Contact page. No current status or delivery success is implied by these historical details.')}</span>
-        </div>
-        <div className="contact-form-card">
-          <span className="eyebrow">{t('SEND A MESSAGE')}</span><h2>{t('Contact form')}</h2>
-          <p className="form-disclaimer">{t('formDemo')}</p>
-          <form onSubmit={handleSubmit}>
-            <label>{t('name')}<input name="name" autoComplete="name" required minLength="2" placeholder={t('Name')} /></label>
-            <label>{t('email')}<input name="email" type="email" autoComplete="email" required placeholder="you@example.com" /></label>
-            <label>{t('message')}<textarea name="message" rows="5" required minLength="10" placeholder={t('How can we help?')} /></label>
-            <button type="submit" className="button button-primary">{t('sendMessage')} <Send size={15} /></button>
-            {submitted && <p className="form-success" role="status">{t('Demo validated. No message was sent; a backend is required for delivery.')}</p>}
-          </form>
-        </div>
-      </div></section>
-    </>
+
+          {submissionMessage && <p className="legacy-contact-page-message" role="status">{submissionMessage}</p>}
+        </form>
+      </div>
+    </section>
   )
 }

@@ -1,0 +1,210 @@
+.legacy-shell:has(.legacy-fish-gallery) .legacy-columns main {
+  padding: 0;
+}
+
+.legacy-fish-gallery {
+  width: 100%;
+  padding: 0 20px 24px 25px;
+  color: #000;
+  font: 12px/14px Arial, Helvetica, sans-serif;
+}
+
+.legacy-fish-gallery-page-title {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  height: 42px;
+  margin: 0;
+  padding: 0 10px;
+  border-radius: 0 18px 18px 0;
+  background: #e9e9e9;
+  color: #000;
+  font: bold 14px/1 Arial, Helvetica, sans-serif;
+}
+
+.legacy-fish-gallery-page-title::before {
+  display: inline-flex;
+  flex: 0 0 9px;
+  align-items: center;
+  justify-content: center;
+  width: 9px;
+  height: 9px;
+  border-radius: 2px;
+  background: #333;
+  color: #fff;
+  content: "\203A";
+  font: bold 12px/9px Arial, sans-serif;
+}
+
+.legacy-fish-gallery-title {
+  margin: 28px 0 0;
+  padding: 0;
+  background: transparent;
+  color: #000066;
+  font: bold 14px/16px Arial, Helvetica, sans-serif;
+  text-align: center;
+}
+
+.legacy-shell .legacy-fish-gallery-pagination {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 25px;
+  min-height: 31px;
+  margin: 8px 0 11px;
+  padding: 0;
+  background: transparent;
+  color: #000;
+  font: 12px/16px Arial, Helvetica, sans-serif;
+}
+
+.legacy-fish-gallery-pagination a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 2px;
+  min-width: 20px;
+  color: #555;
+}
+
+.legacy-fish-gallery-pagination a svg {
+  width: 17px;
+  height: 17px;
+  stroke-width: 2.5;
+}
+
+.legacy-fish-gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 130px));
+  justify-content: center;
+  column-gap: 14px;
+  row-gap: 12px;
+  margin: 0 auto;
+}
+
+.legacy-fish-gallery-item {
+  min-width: 0;
+  margin: 0;
+  text-align: center;
+}
+
+.legacy-fish-gallery-thumbnail {
+  display: grid;
+  width: 120px;
+  height: 60px;
+  margin: 0 auto 5px;
+  place-items: center;
+  overflow: hidden;
+  background: #f1f5f5;
+  color: #477a79;
+}
+
+.legacy-fish-gallery-thumbnail svg {
+  width: 56px;
+  height: 42px;
+  stroke-width: 1.4;
+}
+
+.legacy-fish-gallery-thumbnail img {
+  display: block;
+  max-width: 100%;
+  max-height: 100%;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+}
+
+.legacy-fish-gallery-item:nth-child(4n + 2) .legacy-fish-gallery-thumbnail {
+  background: #f5f3ec;
+  color: #8b8054;
+}
+
+.legacy-fish-gallery-item:nth-child(4n + 3) .legacy-fish-gallery-thumbnail {
+  background: #eef2f5;
+  color: #536f83;
+}
+
+.legacy-fish-gallery-item:nth-child(4n) .legacy-fish-gallery-thumbnail {
+  background: #f4eeee;
+  color: #986b68;
+}
+
+.legacy-fish-gallery-item figcaption {
+  color: #000;
+  font: 12px/14px Arial, Helvetica, sans-serif;
+  overflow-wrap: anywhere;
+}
+
+.legacy-fish-gallery-item figcaption span {
+  display: block;
+}
+
+.legacy-fish-scientific {
+  font-style: italic;
+}
+
+.legacy-fish-gallery-image-note,
+.legacy-fish-gallery-unavailable {
+  margin: 16px auto 0;
+  color: #555;
+  font: 11px/15px Arial, Helvetica, sans-serif;
+  text-align: center;
+}
+
+.legacy-fish-gallery-unavailable {
+  max-width: 520px;
+  padding: 14px;
+  border: 1px solid #ddd;
+  background: #fafafa;
+  color: #333;
+}
+
+.legacy-fish-gallery-rule {
+  height: 1px;
+  margin: 13px 0 0;
+  border: 0;
+  background: #d6d6d6;
+}
+
+.legacy-fish-gallery-aquatic-fauna .legacy-fish-gallery-grid {
+  grid-template-columns: repeat(4, minmax(0, 150px));
+  column-gap: 0;
+  row-gap: 8px;
+}
+
+.legacy-fish-gallery-aquatic-fauna .legacy-fish-gallery-thumbnail {
+  width: 100%;
+  height: 120px;
+  margin-bottom: 0;
+  background: #fff;
+  color: #999;
+}
+
+.legacy-fish-gallery-aquatic-fauna .legacy-fish-gallery-item:nth-child(n) .legacy-fish-gallery-thumbnail {
+  background: #fff;
+}
+
+@media (max-width: 850px) {
+  .legacy-fish-gallery {
+    padding: 0 10px 20px;
+  }
+
+  .legacy-fish-gallery-page-title {
+    border-radius: 18px;
+  }
+
+  .legacy-fish-gallery-aquatic-fauna .legacy-fish-gallery-grid {
+    grid-template-columns: repeat(2, minmax(0, 150px));
+  }
+}
+
+@media (max-width: 520px) {
+  .legacy-fish-gallery-grid {
+    grid-template-columns: repeat(2, minmax(0, 130px));
+    column-gap: 8px;
+  }
+
+  .legacy-fish-gallery-aquatic-fauna .legacy-fish-gallery-grid {
+    column-gap: 0;
+  }
+}

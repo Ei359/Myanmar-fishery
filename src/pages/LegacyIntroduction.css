@@ -1,0 +1,302 @@
+.legacy-shell:has(.legacy-brief-introduction) {
+  font-family: Arial, Helvetica, sans-serif;
+  color: #000;
+  background: #fff;
+}
+
+@media (min-width: 851px) {
+  .legacy-shell:has(.legacy-brief-introduction) .legacy-top {
+    height: 60px;
+  }
+
+  .legacy-shell:has(.legacy-brief-introduction) .legacy-red-nav {
+    margin-top: 5px;
+  }
+}
+
+.legacy-shell:has(.legacy-brief-introduction) .legacy-columns {
+  grid-template-columns: 15.2% minmax(0, 1fr) 14.9%;
+  gap: 12px;
+  min-height: 560px;
+  padding: 0;
+}
+
+.legacy-shell:has(.legacy-brief-introduction) .legacy-columns main {
+  padding: 0;
+}
+
+.legacy-shell:has(.legacy-brief-introduction) .legacy-banner {
+  width: 100%;
+  margin: 0 0 4px;
+  border-radius: 12px;
+}
+
+.legacy-brief-introduction {
+  position: relative;
+  width: 100%;
+  margin: 0;
+  padding: 0 20px 0 25px;
+  color: #000;
+  background: #fff;
+}
+
+.legacy-brief-introduction::before {
+  position: absolute;
+  top: 0;
+  left: 13px;
+  width: 12px;
+  height: 42px;
+  border-radius: 18px 0 0 18px;
+  background: #e9e9e9;
+  content: "";
+}
+
+.legacy-introduction-heading {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  height: 42px;
+  margin: 0 0 13px;
+  padding: 0 10px;
+  border: 0;
+  border-radius: 0 18px 18px 0;
+  background: #e9e9e9;
+  color: #000;
+  font: bold 14px/1 Arial, Helvetica, sans-serif;
+  letter-spacing: normal;
+}
+
+.legacy-introduction-heading::before,
+.legacy-shell:has(.legacy-brief-introduction) .legacy-left > h2::before,
+.legacy-shell:has(.legacy-brief-introduction) .legacy-right > h2::before {
+  display: inline-flex;
+  flex: 0 0 9px;
+  align-items: center;
+  justify-content: center;
+  width: 9px;
+  height: 9px;
+  border-radius: 2px;
+  background: #333;
+  color: #fff;
+  content: "\203A";
+  font: bold 12px/9px Arial, sans-serif;
+}
+
+.legacy-introduction-content {
+  width: 100%;
+  color: #000;
+  font: 12px/14px Arial, Helvetica, sans-serif;
+}
+
+.legacy-introduction-content p {
+  margin: 0 0 13px;
+  color: #000;
+  font: 12px/14px Arial, Helvetica, sans-serif;
+  text-align: justify;
+}
+
+.legacy-introduction-content p:last-child {
+  margin-bottom: 0;
+}
+
+.legacy-brief-introduction::after {
+  display: block;
+  height: 1px;
+  margin: 8px -20px 0 -25px;
+  background: #d6d6d6;
+  content: "";
+}
+
+.legacy-shell:has(.legacy-brief-introduction) .legacy-left > h2,
+.legacy-shell:has(.legacy-brief-introduction) .legacy-right > h2 {
+  height: 42px;
+  min-height: 42px;
+  margin: 0 0 3px;
+  padding: 0 20px;
+  border-radius: 18px;
+  font: bold 14px/1 Arial, Helvetica, sans-serif;
+}
+
+.legacy-shell:has(.legacy-brief-introduction) .legacy-left > h2:not(:first-child) {
+  margin-top: 8px;
+}
+
+.legacy-shell:has(.legacy-brief-introduction) .legacy-right > h2:not(:first-child) {
+  margin-top: 9px;
+}
+
+.legacy-shell:has(.legacy-brief-introduction) .legacy-left .legacy-side-navigation {
+  gap: 0;
+  padding: 13px 12px 12px 20px;
+  border-radius: 0 0 18px 18px;
+}
+
+.legacy-shell:has(.legacy-brief-introduction) .legacy-side-navigation a {
+  align-items: flex-start;
+  gap: 8px;
+  color: #000;
+  font: 11px/12px Arial, Helvetica, sans-serif;
+}
+
+.legacy-shell:has(.legacy-brief-introduction) .legacy-arrow {
+  flex: 0 0 7px;
+  color: #000;
+}
+
+.legacy-shell:has(.legacy-brief-introduction) .legacy-contact {
+  padding: 0 12px;
+}
+
+.legacy-shell:has(.legacy-brief-introduction) .legacy-contact p {
+  margin: 8px 0 12px;
+  color: #000;
+  font: 11px/12px Arial, Helvetica, sans-serif;
+}
+
+.legacy-shell:has(.legacy-brief-introduction) .legacy-right-links {
+  padding: 5px 12px 0 20px;
+}
+
+.legacy-shell:has(.legacy-brief-introduction) .legacy-right-links a,
+.legacy-shell:has(.legacy-brief-introduction) .legacy-buying-leads a {
+  color: #000;
+  font: 11px/12px Arial, Helvetica, sans-serif;
+}
+
+.legacy-shell:has(.legacy-brief-introduction) .legacy-more {
+  margin-top: 3px;
+  text-align: right;
+  text-decoration: none;
+}
+
+.legacy-shell:has(.legacy-brief-introduction) .legacy-forum {
+  margin: 8px 12px;
+  font: 11px/12px Arial, Helvetica, sans-serif;
+  text-align: center;
+}
+
+.legacy-shell:has(.legacy-brief-introduction) .legacy-buying-leads {
+  padding: 5px 12px 0 20px;
+  font: 11px/12px Arial, Helvetica, sans-serif;
+}
+
+.legacy-shell:has(.legacy-brief-introduction) .legacy-buying-leads strong {
+  display: block;
+  margin: 0 0 12px;
+  padding-left: 5px;
+}
+
+.legacy-shell:has(.legacy-brief-introduction) .legacy-ad {
+  display: flex;
+  min-height: 73px;
+  align-items: center;
+  justify-content: center;
+  margin: 0 12px;
+  padding: 10px 5px;
+  border-bottom: 1px solid #ccc;
+}
+
+.legacy-shell:has(.legacy-brief-introduction) .legacy-ad img,
+.legacy-ad-wordmark {
+  display: flex;
+  width: 150px;
+  height: 50px;
+  max-width: 100%;
+  align-items: center;
+  justify-content: center;
+  object-fit: contain;
+}
+
+.legacy-shell:has(.legacy-brief-introduction) .legacy-ad-wordmark {
+  flex-direction: column;
+  text-align: center;
+}
+
+.legacy-shell:has(.legacy-brief-introduction) .legacy-ad-kitchen {
+  color: #d31319;
+  font-family: Georgia, 'Times New Roman', serif;
+}
+
+.legacy-ad-kitchen strong {
+  font-size: 18px;
+  line-height: 20px;
+}
+
+.legacy-ad-kitchen span {
+  font-size: 10px;
+  font-weight: bold;
+}
+
+.legacy-shell:has(.legacy-brief-introduction) .legacy-ad-academy {
+  background: #0861a8;
+  color: #fff;
+  font-size: 9px;
+  line-height: 12px;
+}
+
+.legacy-ad-academy strong {
+  font-size: 13px;
+  line-height: 17px;
+}
+
+.legacy-shell:has(.legacy-brief-introduction) .legacy-footer {
+  display: grid;
+  grid-template-columns: 30% 1fr 88px;
+  align-items: center;
+  min-height: 64px;
+  margin-top: 24px;
+  padding: 0 4.3%;
+  border-radius: 18px 18px 0 0;
+  background: #eaeaea;
+  font: 11px Arial, Helvetica, sans-serif;
+}
+
+.legacy-shell:has(.legacy-brief-introduction) .legacy-footer > span:first-child {
+  font-size: 13px;
+}
+
+.legacy-shell:has(.legacy-brief-introduction) .legacy-footer-counter {
+  width: 88px;
+  height: 62px;
+  border: 1px solid #bdbdbd;
+  background: #eaeaea;
+}
+
+@media (max-width: 850px) {
+  .legacy-shell:has(.legacy-brief-introduction) .legacy-columns {
+    grid-template-columns: 1fr;
+    min-height: 0;
+    gap: 15px;
+    padding: 0 10px;
+  }
+
+  .legacy-brief-introduction {
+    padding: 0 10px;
+  }
+
+  .legacy-brief-introduction::before {
+    display: none;
+  }
+
+  .legacy-introduction-heading {
+    border-radius: 18px;
+  }
+
+  .legacy-introduction-content p {
+    font-size: 13px;
+    line-height: 18px;
+    text-align: left;
+  }
+
+  .legacy-shell:has(.legacy-brief-introduction) .legacy-footer {
+    grid-template-columns: 1fr;
+    gap: 12px;
+    padding: 20px;
+    text-align: center;
+  }
+
+  .legacy-shell:has(.legacy-brief-introduction) .legacy-footer-counter {
+    display: none;
+  }
+}

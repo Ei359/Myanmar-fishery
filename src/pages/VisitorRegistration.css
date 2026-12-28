@@ -1,0 +1,169 @@
+.legacy-shell:has(.legacy-visitor-registration) .legacy-columns main {
+  padding: 0;
+}
+
+.legacy-visitor-registration {
+  width: 100%;
+  padding: 0 20px 0 25px;
+  color: #000;
+  font: 12px/14px Arial, Helvetica, sans-serif;
+}
+
+.legacy-visitor-registration-heading {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  height: 42px;
+  margin: 0;
+  padding: 0 10px;
+  border-radius: 0 18px 18px 0;
+  background: #e9e9e9;
+  color: #000;
+  font: bold 14px/1 Arial, Helvetica, sans-serif;
+}
+
+.legacy-visitor-registration-heading::before {
+  display: inline-flex;
+  flex: 0 0 9px;
+  align-items: center;
+  justify-content: center;
+  width: 9px;
+  height: 9px;
+  border-radius: 2px;
+  background: #333;
+  color: #fff;
+  content: "\203A";
+  font: bold 12px/9px Arial, sans-serif;
+}
+
+.legacy-visitor-registration-copy {
+  margin-top: 14px;
+  text-align: center;
+}
+
+.legacy-shell .legacy-visitor-registration-copy h2 {
+  margin: 0;
+  background: transparent;
+  color: #f00;
+  font: bold 16px/16px Arial, Helvetica, sans-serif;
+  padding: 0;
+}
+
+.legacy-visitor-registration-copy p {
+  margin: 16px 0 14px;
+  font: 13px/16px Arial, Helvetica, sans-serif;
+}
+
+.legacy-visitor-registration-section-title {
+  margin: 0;
+  color: #000066;
+  font: bold 14px/18px Arial, Helvetica, sans-serif;
+}
+
+.legacy-visitor-registration-form {
+  width: min(517px, 100%);
+  margin: 14px auto 0;
+  font: 13px/16px Arial, Helvetica, sans-serif;
+}
+
+.legacy-visitor-registration-intent {
+  margin: 0 0 12px;
+  text-align: left;
+}
+
+.legacy-visitor-registration-number,
+.legacy-visitor-registration-duration {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  margin-bottom: 7px;
+  white-space: nowrap;
+}
+
+.legacy-visitor-registration-number input {
+  width: 106px;
+}
+
+.legacy-visitor-registration-duration input {
+  width: 106px;
+}
+
+.legacy-visitor-registration-field {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 6px;
+  margin-bottom: 6px;
+}
+
+.legacy-visitor-registration-form input,
+.legacy-visitor-registration-form textarea {
+  box-sizing: border-box;
+  min-height: 0;
+  padding: 2px 3px;
+  border: 1px solid #888;
+  border-radius: 0;
+  background: #fff;
+  color: #000;
+  font: 13px Arial, Helvetica, sans-serif;
+}
+
+.legacy-visitor-registration-field input {
+  width: 317px;
+  max-width: 100%;
+  height: 21px;
+}
+
+.legacy-visitor-registration-field textarea {
+  width: 277px;
+  max-width: 100%;
+  height: 81px;
+  resize: both;
+}
+
+.legacy-visitor-registration-submit {
+  display: flex;
+  justify-content: center;
+  width: 317px;
+  max-width: 100%;
+}
+
+.legacy-visitor-registration-submit button {
+  min-height: 0;
+  padding: 2px 8px;
+  border: 1px solid #888;
+  border-radius: 2px;
+  background: #eee;
+  color: #000;
+  font: 13px Arial, Helvetica, sans-serif;
+  cursor: pointer;
+}
+
+.legacy-visitor-registration-message {
+  margin: 8px 0;
+  color: #a00;
+}
+
+@media (max-width: 850px) {
+  .legacy-visitor-registration {
+    padding: 0 10px;
+  }
+
+  .legacy-visitor-registration-heading {
+    border-radius: 18px;
+  }
+
+  .legacy-visitor-registration-copy p {
+    text-align: left;
+  }
+
+  .legacy-visitor-registration-number,
+  .legacy-visitor-registration-duration {
+    flex-wrap: wrap;
+    white-space: normal;
+  }
+
+  .legacy-visitor-registration-duration input {
+    max-width: 72px;
+  }
+}

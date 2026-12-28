@@ -1,0 +1,196 @@
+.legacy-shell:has(.legacy-participant-registration) .legacy-columns main {
+  padding: 0;
+}
+
+.legacy-participant-registration {
+  width: 100%;
+  padding: 0 20px 0 25px;
+  color: #000;
+  font: 12px/14px Arial, Helvetica, sans-serif;
+}
+
+.legacy-participant-registration-heading {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  height: 42px;
+  margin: 0;
+  padding: 0 10px;
+  border-radius: 0 18px 18px 0;
+  background: #e9e9e9;
+  color: #000;
+  font: bold 14px/1 Arial, Helvetica, sans-serif;
+}
+
+.legacy-participant-registration-heading::before {
+  display: inline-flex;
+  flex: 0 0 9px;
+  align-items: center;
+  justify-content: center;
+  width: 9px;
+  height: 9px;
+  border-radius: 2px;
+  background: #333;
+  color: #fff;
+  content: "\203A";
+  font: bold 12px/9px Arial, sans-serif;
+}
+
+.legacy-participant-registration-copy {
+  margin-top: 14px;
+  text-align: center;
+}
+
+.legacy-shell .legacy-participant-registration-copy h2 {
+  margin: 0;
+  padding: 0;
+  background: transparent;
+  color: #f00;
+  font: bold 16px/16px Arial, Helvetica, sans-serif;
+}
+
+.legacy-participant-registration-copy p {
+  margin: 16px 0 14px;
+  font: 13px/16px Arial, Helvetica, sans-serif;
+}
+
+.legacy-participant-registration-section-title {
+  margin: 0;
+  color: #000066;
+  font: bold 14px/18px Arial, Helvetica, sans-serif;
+}
+
+.legacy-participant-registration-form {
+  width: 100%;
+  margin: 14px 0 0;
+  font: 13px/16px Arial, Helvetica, sans-serif;
+}
+
+.legacy-participant-registration-intent {
+  margin: 0 0 22px;
+}
+
+.legacy-participant-registration-exhibits label {
+  display: flex;
+  align-items: center;
+  gap: 3px;
+  height: 23px;
+}
+
+.legacy-participant-registration-exhibits input {
+  width: 387px;
+  max-width: calc(100% - 24px);
+  height: 21px;
+  margin-left: 0;
+}
+
+.legacy-participant-registration-required {
+  margin: 8px 0 2px;
+}
+
+.legacy-participant-registration-booths {
+  position: relative;
+  min-height: 58px;
+}
+
+.legacy-participant-registration-booths > div {
+  position: absolute;
+  top: -18px;
+  left: 406px;
+  display: grid;
+  grid-template-columns: auto 16px;
+  align-items: center;
+  row-gap: 14px;
+}
+
+.legacy-participant-registration-booths label {
+  white-space: nowrap;
+}
+
+.legacy-participant-registration-booths input {
+  width: 13px;
+  height: 13px;
+  margin: 0;
+}
+
+.legacy-participant-registration-field {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 6px;
+  margin-bottom: 6px;
+}
+
+.legacy-participant-registration-form input:not([type="checkbox"]),
+.legacy-participant-registration-form textarea {
+  box-sizing: border-box;
+  min-height: 0;
+  padding: 2px 3px;
+  border: 1px solid #888;
+  border-radius: 0;
+  background: #fff;
+  color: #000;
+  font: 13px Arial, Helvetica, sans-serif;
+}
+
+.legacy-participant-registration-field input {
+  width: 317px;
+  max-width: 100%;
+  height: 21px;
+}
+
+.legacy-participant-registration-field textarea {
+  width: 277px;
+  max-width: 100%;
+  height: 81px;
+  resize: both;
+}
+
+.legacy-participant-registration-submit {
+  display: flex;
+  justify-content: flex-start;
+  width: 317px;
+  max-width: 100%;
+}
+
+.legacy-participant-registration-submit button {
+  min-height: 0;
+  padding: 2px 8px;
+  border: 1px solid #888;
+  border-radius: 2px;
+  background: #eee;
+  color: #000;
+  font: 13px Arial, Helvetica, sans-serif;
+  cursor: pointer;
+}
+
+.legacy-participant-registration-message {
+  margin: 8px 0;
+  color: #a00;
+}
+
+.legacy-participant-registration::after {
+  display: block;
+  height: 1px;
+  margin: 24px 0 0 -25px;
+  background: #d6d6d6;
+  content: "";
+}
+
+@media (max-width: 850px) {
+  .legacy-participant-registration {
+    padding: 0 10px;
+  }
+
+  .legacy-participant-registration-heading {
+    border-radius: 18px;
+  }
+
+  .legacy-participant-registration-copy p {
+    text-align: left;
+  }
+
+  .legacy-participant-registration-booths > div {
+    left: min(406px, 55%);
+  }
+}

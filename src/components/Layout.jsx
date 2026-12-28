@@ -14,26 +14,26 @@ const navigation = [
   ['Marine Fishes', '/fisheries/marine-fisheries'],
   ['Aquatic Fauna', '/fisheries/aquatic-fauna'],
   ['Introduction', '/about'],
-  ['Participants List 2003', '/events'],
-  ['Booth Plan', '/events'],
-  ['General Information', '/about'],
-  ['Intimation Form For Participants', '/events'],
-  ['Intimation Form For Visitors', '/events'],
-  ['Participants List 2002', '/events'],
+  ['Participants List 2003', '/participants/2003'],
+  ['Booth Plan', '/booth-plan'],
+  ['General Information', '/general-information'],
+  ['Intimation Form For Participants', '/participant-registration'],
+  ['Intimation Form For Visitors', '/visitor-registration'],
+  ['Participants List 2002', '/participants/2002'],
   [
     'Myanmar Fishery Products Processors & Exporters Association',
     '/about'
   ],
-  ['Member Info', '/about/structure'],
+  ['Member Info', '/about/member-info'],
   ['Contact Us', '/contact']
 ]
 
 const topNavigation = [
   ['Home', '/'],
   ['Introduction', '/about'],
-  ['General Information', '/about/vision-mission'],
-  ['Exhibitor Registration', '/events'],
-  ['Visitor Registration', '/events'],
+  ['General Information', '/general-information'],
+  ['Exhibitor Registration', '/participant-registration'],
+  ['Visitor Registration', '/visitor-registration'],
   ['Contact Us', '/contact']
 ]
 
@@ -52,12 +52,22 @@ const advertisements = [
   { image: 'myanmarca', name: 'Myanmar CA' }
 ]
 
+const introductionAdvertisements = [
+  { image: 'kitchenmart', name: 'Kitchen Mart Super Market' },
+  { image: 'shweacademy', name: 'Shwe Academy' },
+  { image: 'shweying', name: 'Myanmar Shweying' },
+  { image: 'larba', name: 'Myanmar Lar Ba' }
+]
+
 const assetPath = `${import.meta.env.BASE_URL}legacy/`
 
 export default function Layout() {
   const [query, setQuery] = useState('')
   const navigate = useNavigate()
   const location = useLocation()
+  const displayedAdvertisements = location.pathname === '/about'
+    ? introductionAdvertisements
+    : advertisements
 
   useEffect(() => {
     window.scrollTo(0, 0)
@@ -66,9 +76,14 @@ export default function Layout() {
   function handleSearch(event) {
     event.preventDefault()
 
-    if (query.trim()) {
-      navigate(`/search?q=${encodeURIComponent(query.trim())}`)
+    if (!query.trim()) {
+      const input = event.currentTarget.querySelector('input')
+      input.setCustomValidity('Enter a search term.')
+      input.reportValidity()
+      return
     }
+
+    navigate(`/search?q=${encodeURIComponent(query.trim())}`)
   }
 
   return (
@@ -95,10 +110,12 @@ export default function Layout() {
           <input
             id="legacy-search"
             type="text"
+            required
             value={query}
-            onChange={(event) =>
+            onChange={(event) => {
+              event.currentTarget.setCustomValidity('')
               setQuery(event.target.value)
-            }
+            }}
           />
 
           <button type="submit">Go</button>
@@ -233,12 +250,21 @@ export default function Layout() {
 
           <h2>Classified Ads</h2>
 
-          {advertisements.map((ad) => (
+          {displayedAdvertisements.map((ad) => (
             <div className="legacy-ad" key={ad.image}>
-              <img
-                src={`${assetPath}${ad.image}.webp`}
-                alt={ad.name}
-              />
+              {ad.image === 'kitchenmart' ? (
+                <div className="legacy-ad-wordmark legacy-ad-kitchen" role="img" aria-label={ad.name}>
+                  <strong>Kitchen Mart</strong><span>Super Market</span>
+                </div>
+              ) : ad.image === 'shweacademy' ? (
+                <div className="legacy-ad-wordmark legacy-ad-academy" role="img" aria-label={ad.name}>
+                  <strong>Shwe Academy</strong>
+                  <span>Furniture, Export &amp; Import</span>
+                  <span>Trading, Fishery &amp; Marine</span>
+                </div>
+              ) : (
+                <img src={`${assetPath}${ad.image}.webp`} alt={ad.name} />
+              )}
             </div>
           ))}
 
@@ -254,6 +280,7 @@ export default function Layout() {
           Prepared by DPS.
           Last Modified : 1st Jan, 2008 (slm)
         </span>
+        <span className="legacy-footer-counter" aria-hidden="true" />
       </footer>
 
     </div>

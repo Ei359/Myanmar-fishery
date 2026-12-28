@@ -1,0 +1,180 @@
+.legacy-shell:has(.legacy-contact-page) .legacy-columns main {
+  padding: 0;
+}
+
+.legacy-contact-page {
+  width: 100%;
+  padding: 0 20px 24px 25px;
+  color: #000;
+  font: 12px/14px Arial, Helvetica, sans-serif;
+}
+
+.legacy-contact-page-title {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  height: 42px;
+  margin: 0;
+  padding: 0 10px;
+  border-radius: 0 18px 18px 0;
+  background: #e9e9e9;
+  color: #000;
+  font: bold 14px/1 Arial, Helvetica, sans-serif;
+}
+
+.legacy-contact-page-title::before {
+  display: inline-flex;
+  flex: 0 0 9px;
+  align-items: center;
+  justify-content: center;
+  width: 9px;
+  height: 9px;
+  border-radius: 2px;
+  background: #333;
+  color: #fff;
+  content: "\203A";
+  font: bold 12px/9px Arial, sans-serif;
+}
+
+.legacy-contact-page-heading {
+  margin-top: 14px;
+  text-align: center;
+}
+
+.legacy-shell .legacy-contact-page-heading h2 {
+  margin: 0;
+  padding: 0;
+  background: transparent;
+  color: #000066;
+  font: bold 14px/16px Arial, Helvetica, sans-serif;
+}
+
+.legacy-contact-page-offices {
+  margin-top: 30px;
+  font: 12px/14px Arial, Helvetica, sans-serif;
+}
+
+.legacy-contact-page-offices section + section {
+  margin-top: 30px;
+}
+
+.legacy-contact-page-offices p {
+  margin: 0;
+  font: inherit;
+}
+
+.legacy-contact-page-offices a {
+  color: #c00;
+  text-decoration: none;
+}
+
+.legacy-contact-page-form {
+  width: 380px;
+  max-width: 100%;
+  margin: 30px 0 0 25%;
+  font: 12px/14px Arial, Helvetica, sans-serif;
+}
+
+.legacy-shell .legacy-contact-page-form h2 {
+  margin: 0 0 2px;
+  padding: 0;
+  background: transparent;
+  color: #f00;
+  font: bold 13px/16px Arial, Helvetica, sans-serif;
+}
+
+.legacy-contact-page-form form {
+  display: grid;
+  grid-template-columns: 88px 10px minmax(0, 1fr);
+  align-items: center;
+  row-gap: 5px;
+}
+
+.legacy-contact-page-form label {
+  white-space: nowrap;
+}
+
+.legacy-contact-page-form input,
+.legacy-contact-page-form textarea {
+  box-sizing: border-box;
+  min-height: 0;
+  padding: 2px 3px;
+  border: 1px solid #888;
+  border-radius: 0;
+  background: #fff;
+  color: #000;
+  font: 13px Arial, Helvetica, sans-serif;
+}
+
+.legacy-contact-page-form input {
+  width: 281px;
+  max-width: 100%;
+  height: 21px;
+}
+
+.legacy-contact-page-form #contact-name,
+.legacy-contact-page-form #contact-telephone,
+.legacy-contact-page-form #contact-fax {
+  width: 177px;
+}
+
+.legacy-contact-page-form #contact-email {
+  width: 247px;
+}
+
+.legacy-contact-page-form textarea {
+  width: 241px;
+  max-width: 100%;
+  height: 110px;
+  resize: both;
+}
+
+.legacy-contact-page-form label[for="contact-request"],
+.legacy-contact-page-form label[for="contact-address"] {
+  align-self: start;
+  padding-top: 3px;
+}
+
+.legacy-contact-page-actions {
+  display: flex;
+  gap: 10px;
+}
+
+.legacy-contact-page-actions button {
+  min-height: 0;
+  padding: 2px 9px;
+  border: 1px solid #888;
+  border-radius: 2px;
+  background: #eee;
+  color: #000;
+  font: 13px Arial, Helvetica, sans-serif;
+  cursor: pointer;
+}
+
+.legacy-contact-page-message {
+  grid-column: 1 / -1;
+  margin: 5px 0 0;
+  color: #a00;
+}
+
+.legacy-contact-page::after {
+  display: block;
+  height: 1px;
+  margin: 24px 0 0 -25px;
+  background: #d6d6d6;
+  content: "";
+}
+
+@media (max-width: 850px) {
+  .legacy-contact-page {
+    padding: 0 10px 20px;
+  }
+
+  .legacy-contact-page-title {
+    border-radius: 18px;
+  }
+
+  .legacy-contact-page-form {
+    margin-left: 0;
+  }
+}

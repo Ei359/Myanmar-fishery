@@ -6,11 +6,17 @@ import Home from './pages/LegacyHome'
 import { About, ExecutiveCommittee, Structure, VisionMission } from './pages/About'
 import { FisheriesDetail, FisheriesIndex } from './pages/Fisheries'
 import { NewsArticle, NewsIndex } from './pages/News'
-import Events from './pages/Events'
+import BoothPlan from './pages/BoothPlan'
+import GeneralInformation from './pages/GeneralInformation'
+import VisitorRegistration from './pages/VisitorRegistration'
+import ParticipantRegistration from './pages/ParticipantRegistration'
+import LegacyLatestNews from './pages/LegacyLatestNews'
 import Publications from './pages/Publications'
 import Gallery from './pages/Gallery'
 import Contact from './pages/Contact'
 import Search from './pages/Search'
+import MemberInfo from './pages/MemberInfo'
+import ParticipantList from './pages/ParticipantList'
 import NotFound from './pages/NotFound'
 import { PrivacyPolicy, Terms } from './pages/Policies'
 
@@ -43,13 +49,21 @@ export default function App() {
           <Route index element={<Home />} />
           <Route path="about" element={<About />} />
           <Route path="about/vision-mission" element={<VisionMission />} />
+          <Route path="general-information" element={<GeneralInformation />} />
+          <Route path="visitor-registration" element={<VisitorRegistration />} />
+          <Route path="participant-registration" element={<ParticipantRegistration />} />
           <Route path="about/structure" element={<Structure />} />
+          <Route path="about/member-info" element={<MemberInfo />} />
+          <Route path="participants/2002" element={<ParticipantList year="2002" />} />
+          <Route path="participants/2003" element={<ParticipantList year="2003" />} />
           <Route path="about/executive-committee" element={<ExecutiveCommittee />} />
           <Route path="fisheries" element={<FisheriesIndex />} />
           <Route path="fisheries/:slug" element={<FisheriesDetail />} />
           <Route path="news" element={<NewsIndex />} />
+          <Route path="latest-news" element={<LegacyLatestNews />} />
           <Route path="news/:slug" element={<NewsArticle />} />
-          <Route path="events" element={<Events />} />
+          <Route path="events" element={<LegacyLatestNews />} />
+          <Route path="booth-plan" element={<BoothPlan />} />
           <Route path="publications" element={<Publications />} />
           <Route path="gallery" element={<Gallery />} />
           <Route path="contact" element={<Contact />} />

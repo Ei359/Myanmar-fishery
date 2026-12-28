@@ -9,6 +9,7 @@ const navItems = [
     { label: 'Introduction', to: '/about' },
     { label: 'Vision & objectives', to: '/about/vision-mission' },
     { label: 'Organization structure', to: '/about/structure' },
+    { label: 'Member info', to: '/about/member-info' },
     { label: 'Executive committee', to: '/about/executive-committee' },
   ] },
   { label: 'Fisheries sector', to: '/fisheries', children: [
@@ -36,6 +37,12 @@ export default function Header() {
 
   function submitSearch(event) {
     event.preventDefault()
+    if (!query.trim()) {
+      const input = event.currentTarget.querySelector('input')
+      input.setCustomValidity('Enter a search term.')
+      input.reportValidity()
+      return
+    }
     navigate(`/search?q=${encodeURIComponent(query.trim())}`)
     setSearchOpen(false)
     setMobileOpen(false)
@@ -97,7 +104,7 @@ export default function Header() {
         <div className="search-panel">
           <form className="container search-form" onSubmit={submitSearch}>
             <Search size={19} />
-            <input autoFocus aria-label={t('searchPlaceholder')} placeholder={t('searchPlaceholder')} value={query} onChange={(e) => setQuery(e.target.value)} />
+            <input autoFocus required aria-label={t('searchPlaceholder')} placeholder={t('searchPlaceholder')} value={query} onChange={(e) => { e.currentTarget.setCustomValidity(''); setQuery(e.target.value) }} />
             <button className="button button-primary button-small" type="submit">{t('search')}</button>
             <button className="icon-button" type="button" aria-label={t('Close search')} onClick={() => setSearchOpen(false)}><X size={19} /></button>
           </form>

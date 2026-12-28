@@ -3,65 +3,35 @@ import { ArrowUpRight, Check, CircleHelp } from 'lucide-react'
 import PageIntro from '../components/PageIntro'
 import SectionHeading from '../components/SectionHeading'
 import { useTranslation } from 'react-i18next'
-
-const objectives = [
-  'Develop awareness of Myanmar’s fishery and livestock products internationally.',
-  'Gain market access for fishery and livestock products.',
-  'Attract foreign investment in the fishery and livestock sectors.',
-  'Obtain technical know-how for production and related manufacturing.',
-  'Produce and share healthy consumer goods, including high-quality value-added products.',
-]
+import './LegacyIntroduction.css'
+import './LegacyObjectives.css'
 
 export function About() {
-  const { t } = useTranslation()
   return (
-    <>
-      <PageIntro title="About the portal" summary="A modern presentation of a historic Myanmar fisheries information and trade exchange portal." />
-      <section className="section">
-        <div className="container about-layout">
-          <div className="prose-content">
-            <span className="eyebrow">{t('INTRODUCTION')}</span>
-            <h2>{t('Myanmar Fishery & Livestock Online')}</h2>
-            <p>{t('The archived website described itself as the home to Myanmar’s fishery business and as an online information and trade exchange portal for fishery and livestock. It presented sector information, association links, member information, news and trade notices.')}</p>
-            <p>{t('This redesign preserves that historic identity and the available source material. It is not a representation that the portal, its contacts, services or listed organizations remain active today.')}</p>
-            <Link to="/about/vision-mission" className="button button-primary">{t('Read original objectives')} <ArrowUpRight size={16} /></Link>
-          </div>
-          <aside className="archive-note">
-            <span className="archive-note-icon"><CircleHelp size={20} /></span>
-            <span className="eyebrow">{t('SOURCE NOTE')}</span>
-            <h3>{t('Historical information, clearly marked')}</h3>
-            <p>{t('The provided Wayback capture shows a legacy portal with a footer noting “Last Modified: 1st Jan, 2008.” Dated news items are presented as historical archive content.')}</p>
-            <div className="note-rule" />
-            <strong>{t('What’s not verified')}</strong>
-            <p>{t('Current leadership, active programs, statistics, event dates and present-day contact details.')}</p>
-          </aside>
-        </div>
-      </section>
-      <section className="section section-surface">
-        <div className="container">
-          <SectionHeading eyebrow="THE ORIGINAL PORTAL" title="Its stated objectives" description="Transcribed and lightly edited for readability from the archived homepage." />
-          <div className="objective-list">
-            {objectives.map((objective, index) => <div className="objective-row" key={objective}><span>0{index + 1}</span><Check size={18} /><p>{t(objective)}</p></div>)}
-          </div>
-        </div>
-      </section>
-    </>
+    <section className="legacy-brief-introduction" aria-labelledby="brief-introduction-title">
+      <h1 id="brief-introduction-title" className="legacy-introduction-heading">Brief Introduction</h1>
+      <div className="legacy-introduction-content">
+        <p>Myanmar, a member of ASEAN has a long coastline of 2832 kilometers. The total area of swamps along the coast is about 0.5 million hectares which provides a very good base for the development of aquaculture including shrimp and prawn culture. According to surveys in marine fisheries, the Maximum Sustainable Yield of Myanmar is estimated at about 1.05 million tons per year, out of which one million ton was exploited last year. Inland water bodies such as natural lakes, reservoirs, river systems etc. cover an area of about 8.2 million hectares. At present, flood fisheries produce about seventy thousand tons of fish and prawn annually. To satisfy increasing demands, aquaculture, and to a lesser extent, inland fisheries will provide better opportunities for increasing Myanmar's fish production.</p>
+        <p>Livestock breeding of pedigree stock cattle, buffalo, sheep, goat, pig and poultry etc... form an integral part of the rural economy. Ownership of livestock is characterized by small individual herds and flocks. For the environmentally-friendly sustainable development of the livestock breeding industry, vast pasturelands with suitable climate and animal feed are available in different unpolluted regions.</p>
+        <p>To increase production of meat and fish products for domestic consumption and share the surplus with other countries is one of the sectoral policies and principle objectives of the livestock and fishery sector. This Fair is aimed to expand market share of Myanmar's surplus fishery and livestock products within the region and to visualize the investment potentials of the sector.</p>
+        <p>It is hoped that Myanmar Fishery and Livestock Fair-2003 will bring about more business contacts and promote intraregional trade in the sector. For foreign entrepreneurs who wish to participate in the Fair and for those wishing to visit.</p>
+      </div>
+    </section>
   )
 }
 
 export function VisionMission() {
-  const { t } = useTranslation()
   return (
-    <>
-      <PageIntro title="Vision & objectives" items={[{ label: 'About us', to: '/about' }, { label: 'Vision & objectives' }]} summary="The objectives below are the aims published on the historical portal; they are not presented as a current strategy." />
-      <section className="section"><div className="container narrow-content">
-        <span className="eyebrow">{t('ARCHIVED OBJECTIVES')}</span>
-        <h2>{t('Knowledge, market access and international awareness')}</h2>
-        <p>{t('The archive did not publish a separate formal vision statement. It did provide the following objectives for the portal:')}</p>
-        <ol className="numbered-list">{objectives.map((item) => <li key={item}>{t(item)}</li>)}</ol>
-        <p className="source-caption">{t('Source: myanmarfishery.com archived homepage. The archived site footer states it was last modified 1 January 2008.')}</p>
-      </div></section>
-    </>
+    <section className="legacy-objectives" aria-labelledby="legacy-objectives-title">
+      <h1 id="legacy-objectives-title" className="legacy-objectives-heading">Objectives</h1>
+      <div className="legacy-objectives-content">
+        <p>To develop awareness of Myanmar’s developing fishery and livestock products internationally.</p>
+        <p>To gain market access for the fishery and livestock products.</p>
+        <p>To attract foreign investment in fishery and livestock sector.</p>
+        <p>To obtain technical know-how of fishery and livestock production and other related manufacturing.</p>
+        <p>To produce and share healthy consumer goods, including high quality value added products.</p>
+      </div>
+    </section>
   )
 }
 

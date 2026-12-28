@@ -621,13 +621,13 @@ body {
 
 .legacy-banner {
   display: block;
-  width: calc(100% - 12px);
+  width: 100%;
   max-width: none;
   height: 195px;
-  margin: 0 0 4px 12px;
+  margin: 0 0 4px;
   padding: 0;
   overflow: hidden;
-  border-radius: 0 12px 12px 0;
+  border-radius: 12px;
   background: linear-gradient(
     to bottom,
     #00b4ec,
@@ -1086,19 +1086,40 @@ body {
 ========================================== */
 
 .legacy-footer {
-  display: flex;
+  position: relative;
+  display: grid;
+  grid-template-columns: 30% minmax(0, 1fr) 88px;
   align-items: center;
-  justify-content: flex-start;
-  gap: 24%;
+  gap: 0;
   width: 100%;
-  min-height: 65px;
+  min-height: 64px;
   margin-top: 24px;
-  padding: 20px 4%;
+  padding: 0 4.3%;
   background: #eaeaea;
   border-radius: 18px 18px 0 0;
   font-family: Arial, sans-serif;
   font-size: 11px;
   color: #000000;
+}
+
+.legacy-footer > span:first-child {
+  font-size: 13px;
+}
+
+.legacy-footer > span:nth-child(2) {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  white-space: nowrap;
+  text-align: center;
+}
+
+.legacy-footer-counter {
+  justify-self: end;
+  width: 88px;
+  height: 62px;
+  border: 1px solid #bdbdbd;
+  background: #eaeaea;
 }
 
 /* ==========================================
@@ -1249,9 +1270,20 @@ body {
   }
 
   .legacy-footer {
-    flex-direction: column;
+    grid-template-columns: 1fr;
     gap: 12px;
+    padding: 20px;
     text-align: center;
+  }
+
+  .legacy-footer > span:nth-child(2) {
+    position: static;
+    transform: none;
+    white-space: normal;
+  }
+
+  .legacy-footer-counter {
+    display: none;
   }
 }
 

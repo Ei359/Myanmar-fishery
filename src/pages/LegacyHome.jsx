@@ -185,13 +185,13 @@ export default function LegacyHome() {
       <hr />
 
       <h3>
-        <Link to="/events">
-          MPEA Meeting - 15th Dec, 07
+        <Link to="/latest-news">
+          Myanmar Fishery Products Processors &amp; Exporters Association Meeting
         </Link>
       </h3>
 
       <p className="credit">
-        <Link to="/news">more »</Link>
+        <Link to="/latest-news">more »</Link>
       </p>
 
       <hr />

@@ -1,0 +1,121 @@
+.legacy-shell:has(.legacy-participant-list) .legacy-columns main {
+  padding: 0;
+}
+
+.legacy-participant-list {
+  width: 100%;
+  padding: 0 20px 24px 25px;
+  color: #000;
+  font: 12px/14px Arial, Helvetica, sans-serif;
+}
+
+.legacy-participant-list-heading {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  height: 42px;
+  margin: 0;
+  padding: 0 10px;
+  border-radius: 0 18px 18px 0;
+  background: #e9e9e9;
+  color: #000;
+  font: bold 14px/1 Arial, Helvetica, sans-serif;
+}
+
+.legacy-participant-list-heading::before {
+  display: inline-flex;
+  flex: 0 0 9px;
+  align-items: center;
+  justify-content: center;
+  width: 9px;
+  height: 9px;
+  border-radius: 2px;
+  background: #333;
+  color: #fff;
+  content: "\203A";
+  font: bold 12px/9px Arial, sans-serif;
+}
+
+.legacy-participant-list .legacy-participant-list-section-heading {
+  margin: 29px 0 5px;
+  padding: 0;
+  background: transparent;
+  color: #000;
+  font: bold 14px/18px Arial, Helvetica, sans-serif;
+}
+
+.legacy-participant-list-section-label {
+  margin: 0;
+  color: #000;
+  font: bold 12px/16px Arial, Helvetica, sans-serif;
+}
+
+.legacy-participant-list-table-wrap {
+  width: min(100%, 532px);
+  margin: 14px auto 20px;
+  overflow-x: auto;
+}
+
+.legacy-participant-list-table {
+  width: 100%;
+  min-width: 500px;
+  border: 1px solid #8b9299;
+  border-collapse: collapse;
+  color: #102d4c;
+  font: 12px/14px Arial, Helvetica, sans-serif;
+  table-layout: fixed;
+}
+
+.legacy-participant-list-caption {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.legacy-participant-list-number-column {
+  width: 7%;
+}
+
+.legacy-participant-list-company-column {
+  width: 64%;
+}
+
+.legacy-participant-list-booth-column {
+  width: 29%;
+}
+
+.legacy-participant-list-table th,
+.legacy-participant-list-table td {
+  padding: 2px 4px;
+  border: 1px solid #b6bbc0;
+  vertical-align: top;
+  overflow-wrap: anywhere;
+}
+
+.legacy-participant-list-table tbody td:first-child {
+  padding-right: 6px;
+  text-align: right;
+}
+
+.legacy-participant-list-table th {
+  background: #eff6f9;
+  color: #000;
+  font-weight: bold;
+  text-align: center;
+}
+
+@media (max-width: 850px) {
+  .legacy-participant-list {
+    padding: 0 10px 20px;
+  }
+
+  .legacy-participant-list-heading {
+    border-radius: 18px;
+  }
+}

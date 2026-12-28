@@ -1,0 +1,65 @@
+.legacy-shell:has(.legacy-objectives) .legacy-columns main {
+  padding: 0;
+}
+
+.legacy-objectives {
+  width: 100%;
+  padding: 0 20px 24px 25px;
+  color: #000;
+  font: 12px/14px Arial, Helvetica, sans-serif;
+}
+
+.legacy-objectives-heading {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  height: 42px;
+  margin: 0;
+  padding: 0 10px;
+  border-radius: 0 18px 18px 0;
+  background: #e9e9e9;
+  color: #000;
+  font: bold 14px/1 Arial, Helvetica, sans-serif;
+}
+
+.legacy-objectives-heading::before {
+  display: inline-flex;
+  flex: 0 0 9px;
+  align-items: center;
+  justify-content: center;
+  width: 9px;
+  height: 9px;
+  border-radius: 2px;
+  background: #333;
+  color: #fff;
+  content: "\203A";
+  font: bold 12px/9px Arial, sans-serif;
+}
+
+.legacy-objectives-content {
+  margin-top: 12px;
+}
+
+.legacy-objectives-content p {
+  margin: 0 0 11px;
+  color: #000;
+  font: 12px/14px Arial, Helvetica, sans-serif;
+}
+
+.legacy-objectives::after {
+  display: block;
+  height: 1px;
+  margin: 8px -20px 0 -25px;
+  background: #d6d6d6;
+  content: "";
+}
+
+@media (max-width: 850px) {
+  .legacy-objectives {
+    padding: 0 10px 20px;
+  }
+
+  .legacy-objectives-heading {
+    border-radius: 18px;
+  }
+}

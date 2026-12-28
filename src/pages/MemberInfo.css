@@ -1,0 +1,96 @@
+.legacy-shell:has(.legacy-member-info) .legacy-columns main {
+  padding: 0;
+}
+
+.legacy-member-info {
+  width: 100%;
+  padding: 0 20px 24px 25px;
+  color: #000;
+  font: 12px/14px Arial, Helvetica, sans-serif;
+}
+
+.legacy-member-info-heading {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  height: 42px;
+  margin: 0;
+  padding: 0 10px;
+  border-radius: 0 18px 18px 0;
+  background: #e9e9e9;
+  color: #000;
+  font: bold 14px/1 Arial, Helvetica, sans-serif;
+}
+
+.legacy-member-info-heading::before {
+  display: inline-flex;
+  flex: 0 0 9px;
+  align-items: center;
+  justify-content: center;
+  width: 9px;
+  height: 9px;
+  border-radius: 2px;
+  background: #333;
+  color: #fff;
+  content: "\203A";
+  font: bold 12px/9px Arial, sans-serif;
+}
+
+.legacy-member-info-table-wrap {
+  margin-top: 29px;
+  overflow-x: auto;
+}
+
+.legacy-member-info-table {
+  width: 100%;
+  min-width: 640px;
+  border: 1px solid #333;
+  border-collapse: collapse;
+  color: #000;
+  font: 12px/14px Arial, Helvetica, sans-serif;
+  text-align: left;
+}
+
+.legacy-member-info-caption {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.legacy-member-info-number-column {
+  width: 4.5%;
+}
+
+.legacy-member-info-company-column {
+  width: 47%;
+}
+
+.legacy-member-info-table th,
+.legacy-member-info-table td {
+  padding: 2px 3px;
+  border: 1px solid #333;
+  vertical-align: top;
+  overflow-wrap: anywhere;
+}
+
+.legacy-member-info-table th {
+  background: #a7c7df;
+  font-weight: bold;
+  text-align: center;
+}
+
+@media (max-width: 850px) {
+  .legacy-member-info {
+    padding: 0 10px 20px;
+  }
+
+  .legacy-member-info-heading {
+    border-radius: 18px;
+  }
+}

@@ -1,0 +1,86 @@
+.legacy-shell:has(.legacy-booth-plan) .legacy-columns main {
+  padding: 0;
+}
+
+.legacy-booth-plan {
+  width: 100%;
+  padding: 0 20px 24px 25px;
+  color: #000;
+  font: 12px/14px Arial, Helvetica, sans-serif;
+}
+
+.legacy-booth-plan-heading {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  height: 42px;
+  margin: 0;
+  padding: 0 10px;
+  border-radius: 0 18px 18px 0;
+  background: #e9e9e9;
+  color: #000;
+  font: bold 14px/1 Arial, Helvetica, sans-serif;
+}
+
+.legacy-booth-plan-heading::before {
+  display: inline-flex;
+  flex: 0 0 9px;
+  align-items: center;
+  justify-content: center;
+  width: 9px;
+  height: 9px;
+  border-radius: 2px;
+  background: #333;
+  color: #fff;
+  content: "\203A";
+  font: bold 12px/9px Arial, sans-serif;
+}
+
+.legacy-booth-plan-intro {
+  margin: 13px 0 10px;
+  font-weight: bold;
+}
+
+.legacy-booth-plan-table {
+  width: 100%;
+  border: 1px solid #666;
+  border-collapse: collapse;
+  color: #000;
+  font: 12px/15px Arial, Helvetica, sans-serif;
+  text-align: left;
+}
+
+.legacy-booth-plan-table th,
+.legacy-booth-plan-table td {
+  padding: 5px;
+  border: 1px solid #666;
+  vertical-align: top;
+}
+
+.legacy-booth-plan-table th {
+  width: 24%;
+  color: #000066;
+}
+
+.legacy-booth-plan-note {
+  margin: 13px 0 10px;
+}
+
+.legacy-booth-plan-source {
+  margin: 0;
+}
+
+.legacy-booth-plan a {
+  color: #000066;
+  text-decoration: underline;
+}
+
+@media (max-width: 850px) {
+  .legacy-booth-plan {
+    padding: 0 10px 20px;
+  }
+
+  .legacy-booth-plan-heading {
+    border-radius: 18px;
+  }
+}
